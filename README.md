@@ -16,3 +16,6 @@ This project demonstrates my proficiency with Git version control, branching, an
 
 ## How to View
 You can check the **Commit History** to see the 5+ meaningful updates and the **Pull Requests** tab to see where I merged the branches.
+
+## Update
+Branching task completed
